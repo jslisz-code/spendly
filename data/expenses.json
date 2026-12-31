@@ -1,12 +1,5 @@
 [
   {
-    "id": "6c16dbae-c419-4d20-b781-d3ac18cd2377",
-    "title": "test",
-    "amount": 0,
-    "category": "Food",
-    "date": "2026-12-30"
-  },
-  {
     "id": "e7037b69-638c-4d90-b6c7-60bf08038717",
     "title": "coffee",
     "amount": 4.5,
@@ -110,12 +103,5 @@
     "amount": 0,
     "category": "Food",
     "date": ""
-  },
-  {
-    "id": "42bb879a-b1bc-4027-818c-fb7a28df9860",
-    "title": "asdf",
-    "amount": 0,
-    "category": "Food",
-    "date": "2026-12-30"
   }
 ]
